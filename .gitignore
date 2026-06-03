@@ -1,0 +1,9 @@
+# Build artifacts
+build/
+
+# Model files (large binaries, host-specific)
+model/*.om
+
+# Backup files
+*.bak
+*.bak.*
